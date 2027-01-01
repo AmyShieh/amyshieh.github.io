@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkmy_docusaurus_blog=self.webpackChunkmy_docusaurus_blog||[]).push([["19528"],{4465(s){s.exports=JSON.parse('{"tags":[{"label":"BP(Best Practice)","permalink":"/docs/tags/bp-best-practice","count":1},{"label":"other(coding)","permalink":"/docs/tags/other-coding","count":1}]}')}}]);
